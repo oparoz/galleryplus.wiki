@@ -7,14 +7,14 @@ The current slideshow is using custom code which then loads the [Bigshot](https:
 * Keyboard shortcuts
 * Works on mobile, but no swipe support
 * Automatic controls hiding
-* Image pre-loading (1)
+* Image pre-loading (1 image before or after)
 * Zooming (via mouse or keyboard)
 * Full-screen mode
 * Background colour switch
 * Auto-detection of broken previews
 
 ### Future
-* Auto-luminance
+* Automatic luminance calculation to determine the colour to use for the background
 * More controls (enabled via settings)
 * Swipe support on touch devices
 * Caption
