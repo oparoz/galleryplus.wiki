@@ -30,7 +30,7 @@ This is to make sure that the user interface behaves as expected. It's really ea
 ## Tools
 
 I find [Codeception](http://codeception.com/) easy to use and it makes it possible to use a single tool for behavioural, functional and unit testing.
-If you're a PHPUnit veteran, don't fret! You can write unit tests using the syntax you love and they will be executed just fine.
+If you're a PHPUnit veteran, don't fret! You can write unit and integration tests using the syntax you love and they will be executed just fine.
 
 ### Install Codeception
 
@@ -65,6 +65,7 @@ For the API and acceptance tests, we need to run a local webserver, so it is req
 
 * [Writing Unit Tests for PHPUnit](https://phpunit.de/manual/current/en/writing-tests-for-phpunit.html)
 * [Writing Unit Tests for Codeception](http://codeception.com/docs/05-UnitTests) (if you want to use the BDD style syntax)
+* [Testing web services using Codeception](http://codeception.com/docs/10-WebServices)
 
 ## Reports
 
