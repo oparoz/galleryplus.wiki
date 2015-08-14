@@ -63,8 +63,8 @@ For the API and acceptance tests, we need to run a local webserver, so it is req
 
 ## Documentation
 
-* [Writing Unit Tests for PHPUnit](https://phpunit.de/manual/current/en/writing-tests-for-phpunit.html)
-* [Writing Unit Tests for Codeception](http://codeception.com/docs/05-UnitTests) (if you want to use the BDD style syntax)
+* [Writing unit tests for PHPUnit](https://phpunit.de/manual/current/en/writing-tests-for-phpunit.html)
+* [Writing unit tests for Codeception](http://codeception.com/docs/05-UnitTests) (if you want to use the BDD style syntax)
 * [Testing web services using Codeception](http://codeception.com/docs/10-WebServices)
 
 ## Reports
