@@ -25,14 +25,12 @@ Tests the controllers and the services they use. It's a good way to make sure th
 
 ### Acceptance testing
 
-This is to make sure that the user interface behaves as expected. It's really easy to silently break something in Javascript per example and by automating the detection of elements and using the interface as a user, we can make we don't let down users by shipping a broken product.
+This is to make sure that the user interface behaves as expected. It's really easy to silently break something in Javascript per example and by automating the detection of elements and using the interface as a user, we can make sure we don't let down users by shipping a broken product.
 
 ## Tools
 
-I find [Codeception](http://codeception.com/) easy to use and it makes it possible to use a single tool for Behavioural, Functional and Unit testing.
+I find [Codeception](http://codeception.com/) easy to use and it makes it possible to use a single tool for behavioural, functional and unit testing.
 If you're a PHPUnit veteran, don't fret! You can write unit tests using the syntax you love and they will be executed just fine.
-
-### Running tests
 
 ### Install Codeception
 
@@ -42,7 +40,26 @@ That's it. You can now run commands like this
 
 `php codecept.phar -- version`
 
-Refer to the [quick guide](http://codeception.com/quickstart) if you need more information.
+Refer to the [quick guide](http://codeception.com/quickstart) if you need to customise your installation.
+If you intend on adding and running more than the unit tests, then it's best to install all the required packages via composer.
+
+`composer install -o`
+
+Just make sure to not push your vendor folder if submitting pull requests.
+
+### Running tests
+
+Let's say you've added a test to `tests/unit/service` called `MyServiceTest.php`. To test it, simply run
+
+`php codecept.phar run tests/unit/service/MyServiceTest.php`
+
+If you want to run all the integration tests, it's
+
+`php codecept.phar run integration`
+
+If you want to get more details about what is going on, simply add `-vvv` or `--debug`
+
+For the API and acceptance tests, we need to run a local webserver, so it is required you install all the dependencies via composer. Don't worry, everything stays in the vendor folder and the web server is only run (on port 8000) for the duration of the tests.
 
 ## Documentation
 
