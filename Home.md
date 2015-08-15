@@ -1,1 +1,1 @@
-Welcome to the galleryplus wiki!
+Welcome to the Gallery+ wiki!
