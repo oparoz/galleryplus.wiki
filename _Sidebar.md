@@ -1,7 +1,5 @@
 [[Home]]
 
-[[Project-description]]
-
 * General
 	* [[Browser-support]]
 	* [[Slideshow]]
@@ -12,3 +10,4 @@
 	* [[Coding-guidelines]]
 	* [[Plugin-ideas]]
 	* [[Behavioural,-functional-and-unit-testing-suite]]
+	* [API doc and code coverage report](https://owncloud.github.io/gallery/)
