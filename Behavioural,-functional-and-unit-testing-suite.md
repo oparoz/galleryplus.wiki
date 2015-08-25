@@ -6,13 +6,20 @@ There is a lot of documentation on the Internet about the whys and the hows. Thi
 
 ### Unit testing
 
-Tests each method in isolation by mocking the objects, scalars, arrays it uses
+|       **Speed**       | **Coverage** 	|
+|:---------------------:|:------------:	|
+| :sunny::sunny::sunny: |       ✔      	|
+
+Tests each method in isolation by mocking and stubbing the objects, scalars, arrays it uses
 
 * 100% coverage is not necessary as the [law of diminishing returns](https://en.wikipedia.org/wiki/Diminishing_returns) does apply here
-* It is sometimes ridiculous to unit test some methods as there is so much mocking involved that you can just make the test pass without adding any value
 * Private and static methods **are testable** if needed, just use the right tool for the job
 
 ### Integration testing
+
+|       **Speed**       | **Coverage** 	|
+|:---------------------:|:------------:	|
+| :sunny::sunny:	|       ✔      	|
 
 Tests components together, especially the interaction with `core` components
 
@@ -21,11 +28,26 @@ Tests components together, especially the interaction with `core` components
 
 ### API testing
 
-Tests the controllers and the services they use. It's a good way to make sure the response the frontend gets are in line with what's happening in the backend. Proper status codes, error messages, content-type, etc.
+|       **Speed**       | **Coverage** 	|
+|:---------------------:|:------------:	|
+| :sunny:		|       ✔      	|
+
+It's a good way to make sure the response the frontend gets are in line with what's happening in the backend. 
+
+* Tests the controllers and the services they use.
+* Validates status codes, error messages, content-type, etc.
+* Makes sure the published REST APIs always works
 
 ### Acceptance testing
 
+|       **Speed**      	| **Coverage** 	|
+|:---------------------:|:------------:	|
+|:cloud: 		|       ✘      	|
+
 This is to make sure that the user interface behaves as expected. It's really easy to silently break something in Javascript per example and by automating the detection of elements and using the interface as a user, we can make sure we don't let down users by shipping a broken product.
+
+* Can take screenshots of the entire journey
+* Can be cross-browser tested
 
 ## Documentation
 
