@@ -11,3 +11,4 @@
 	* [[Plugin-ideas]]
 	* [[Behavioural,-functional-and-unit-testing-suite]]
 	* [API doc and code coverage report](https://owncloud.github.io/gallery/)
+	* [[Travis-CI-configuration]]
