@@ -1,6 +1,8 @@
 # Album and special features configuration
 It's possible to configure a Gallery+ album via a simple text file, using the [Yaml](https://en.wikipedia.org/wiki/YAML) markup language.
 
+**Note: You need to refresh the browser after changing your configuration**
+
 ## Features
 
 ### Special features
@@ -23,7 +25,7 @@ The following album features are currently implemented:
 ## Configuration
 
 ### File format
-UTF-8, without BOM. A file created from within the web GUI works.
+UTF-8, **without BOM**. A file created from within the web GUI works.
 
 ### Structure
 It's advised to add a comment in the file, so that people stumbling upon that file know what it's for.
