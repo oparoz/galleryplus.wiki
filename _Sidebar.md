@@ -2,6 +2,7 @@
 
 * General
 	* [[Browser-support]]
+	* [[Shortcuts]]
 	* [[Slideshow]]
 * Configuration
 	* [[Gallery-configuration]]
