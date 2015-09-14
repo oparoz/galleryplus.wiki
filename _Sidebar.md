@@ -4,7 +4,7 @@
 	* [[Browser-support]]
 	* [[Slideshow]]
 * Configuration
-	* [[Album-configuration]]
+	* [[Gallery-configuration]]
 	* [[How-to-ignore-folders]]
 * Developers
 	* [[Coding-guidelines]]
