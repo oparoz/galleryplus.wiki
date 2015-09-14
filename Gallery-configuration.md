@@ -11,6 +11,7 @@ The following special features are currently implemented:
 
 * Enabling native SVG support
 * Enabling access to external shares
+* Showing a button which lets you pick which background, between black and white, should be used for the picture you are currently viewing in the slideshow
 
 ### Albums 
 
