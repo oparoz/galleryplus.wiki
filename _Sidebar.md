@@ -4,6 +4,7 @@
 	* [[Browser-support]]
 	* [[Shortcuts]]
 	* [[Slideshow]]
+	* [[Migrating-from-Gallery--and-vice-versa]]
 * Configuration
 	* [[Gallery-configuration]]
 	* [[How-to-ignore-folders]]
