@@ -70,7 +70,7 @@ features:
 * `description_link`: a markdown file located within the album and which will be parsed and displayed in the info box instead of the description
 * `copyright`: a markdown formatted string. You can add links to external resources if you need to.
 * `copyright_link`: any file (i.e. copyright.html), in the album itself, which will be downloaded when the user clicks on the link
-* `background`: lets you define the colour of the background of the photowall using the RGB hexadecimal representation of that colour. Per example: `"#ffa033"`. **Important:** you must use quotes around the value or it will be ignored. You can use [this colour wheel](http://paletton.com/) to find a colour you like
+* `background`: lets you define the colour of the background of the photowall using the RGB hexadecimal representation of that colour. Per example: `"#ffa033"`. **Important:** you must use quotes around the value or it will be ignored. It is strongly recommended to use a custom theme, with a CSS loading spinner if you intend to use this feature. You can use [this colour wheel](http://paletton.com/) to find a colour you like
 * `inherit`: set it to yes if you want sub-folders to inherit this part of the configuration
 
 #### Sorting
