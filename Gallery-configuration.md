@@ -40,29 +40,39 @@ http://symfony.com/doc/current/components/yaml/yaml_format.html
 ```
 ---
 # Gallery configuration file
+features:
+  external_shares: yes
+  native_svg: yes
+  background_colour_toggle: yes
+design:
+  background: "#ff9f00"
+  inherit: yes
 information:
   description: This is an **album description** which is only shown if there is no `description_link`
   description_link: readme.md
   copyright: Copyright 2003-2015 [interfaSys sàrl](http://www.interfasys.ch), Switzerland
   copyright_link: copyright.md
-  background: "#ff9f00"
   inherit: yes
 sorting:
   type: date
   order: des
   inherit: yes
-features:
-  external_shares: yes
-  native_svg: yes
 ```
 
 ### Supported variables
 
 #### Features
 
+Only supported at either the root of the instance or inside a shared folder
+
 * `external_shares`: set it to yes in your root configuration file if you want to be able to load images coming from external clouds
 * `native_svg`: set it to yes in your root configuration file if you want to be able to see SVG images rendered by the browser. This may represent a security risk if you can't fully trust your SVG files
 * `background_colour_toggle`: set it to yes in your root configuration file if you want to have an additional button in the slideshow, enabling you to toggle the colour of the background of the transparent images you're viewing between black and white
+
+#### Design
+
+* `background`: lets you define the colour of the background of the photowall using the RGB hexadecimal representation of that colour. Per example: `"#ffa033"`. **Important:** you must use quotes around the value or it will be ignored. It is strongly recommended to use a custom theme, with a CSS loading spinner if you intend to use this feature. You can use [this colour wheel](http://paletton.com/) to find a colour you like
+* `inherit`: set it to yes if you want sub-folders to inherit this part of the configuration
 
 #### Album presentation
 
@@ -70,7 +80,6 @@ features:
 * `description_link`: a markdown file located within the album and which will be parsed and displayed in the info box instead of the description
 * `copyright`: a markdown formatted string. You can add links to external resources if you need to.
 * `copyright_link`: any file (i.e. copyright.html), in the album itself, which will be downloaded when the user clicks on the link
-* `background`: lets you define the colour of the background of the photowall using the RGB hexadecimal representation of that colour. Per example: `"#ffa033"`. **Important:** you must use quotes around the value or it will be ignored. It is strongly recommended to use a custom theme, with a CSS loading spinner if you intend to use this feature. You can use [this colour wheel](http://paletton.com/) to find a colour you like
 * `inherit`: set it to yes if you want sub-folders to inherit this part of the configuration
 
 #### Sorting
