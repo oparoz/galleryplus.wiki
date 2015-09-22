@@ -6,7 +6,7 @@
 	* [[Slideshow]]
 	* [Migrating from Gallery+ and vice versa](Migrating-from-Gallery--and-vice-versa)
 * Configuration
-	* [Gallery+ configuration](Gallery-configuration)
+	* [Gallery+ configuration](Gallery--configuration)
 	* [How to ignore folders](How-to-ignore-folders)
 * Developers
 	* [Coding guidelines](Coding-guidelines)
