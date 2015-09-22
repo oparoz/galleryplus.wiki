@@ -39,7 +39,7 @@ http://symfony.com/doc/current/components/yaml/yaml_format.html
 
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 features:
   external_shares: yes
   native_svg: yes
@@ -115,7 +115,7 @@ Applies to the current folder only
 
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 sorting:
   type: date
   order: asc
@@ -128,7 +128,7 @@ Applies to the current folder and all of its sub-folders
 This also shows you the syntax you can use to spread a description over multiple lines
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 information:
   description: | # La Maison Bleue, Winter '16
     This is our Winter 2016 collection shot in **Kyoto**
@@ -146,7 +146,7 @@ You can add standard configuration items to the same configuration file
 
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 features:
   external_shares: yes
 ...
@@ -160,7 +160,7 @@ You can add standard configuration items to the same configuration file
 
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 features:
   native_svg: yes
 ...

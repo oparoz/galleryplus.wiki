@@ -6,11 +6,11 @@
 	* [[Slideshow]]
 	* [Migrating from Gallery+ and vice versa](Migrating-from-Gallery--and-vice-versa)
 * Configuration
-	* [Gallery configuration](Gallery-configuration)
+	* [Gallery+ configuration](Gallery-configuration)
 	* [How to ignore folders](How-to-ignore-folders)
 * Developers
 	* [Coding guidelines](Coding-guidelines)
 	* [Plugin ideas](Plugin-ideas)
 	* [Behavioural, functional and unit testing-suite](Behavioural,-functional-and-unit-testing-suite)
-	* [API doc and code coverage report](https://owncloud.github.io/gallery/)
+	* [API doc and code coverage report](https://interfasys.github.io/galleryplus/)
 	* [Travis CI configuration](Travis-CI-configuration)

@@ -57,7 +57,7 @@ This is to make sure that the user interface behaves as expected. It's really ea
 
 ## Testing the Gallery+ app
 
-https://github.com/owncloud/gallery/blob/master/tests/README.MD
+https://github.com/interfasys/galleryplus/blob/master/tests/README.MD
 
 ## Reports
 
