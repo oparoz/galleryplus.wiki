@@ -1,8 +1,8 @@
-# ownCloud Gallery+ documentation
+# Gallery+ documentation
 
 ## Goals
 
-The goals of the Gallery+ app are:
+The goals of the Gallery+ app for ownCloud are:
 * to provide a more appealing way to visualise media files for both ownCloud and anonymous user
 * to offer a slideshow both from within the app and from the Files app
 * to offer the same features found in the latest version of ownCloud to users of older versions
