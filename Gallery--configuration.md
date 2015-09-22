@@ -1,34 +1,41 @@
-# Album and special features configuration
-It's possible to configure a Gallery+ album via a simple text file, using the [Yaml](https://en.wikipedia.org/wiki/YAML) markup language.
+It's possible to configure a Gallery+ album via a simple text file named **gallery.cnf** which contains parameters structured using the [Yaml](https://en.wikipedia.org/wiki/YAML) markup language.
 
 **Note: You need to refresh the browser after changing your configuration if you want to see the changes in the Files app**
 
-## Features
+# Features
 
-### Special features
+The following features are currently implemented:
 
-The following special features are currently implemented:
+## General
 
 * Enabling native SVG support
 * Enabling access to external shares
-* Showing a button which lets you pick which background, between black and white, should be used for the picture you are currently viewing in the slideshow
 
-### Albums 
-
-The following album features are currently implemented:
+## Albums 
 
 * Adding a link to a file containing a description
 * Typing a simple copyright statement directly in the configuration file
 * Adding a link to a file containing a copyright statement
-* Defining a sort type and order 
+* Defining a sort type and order
+* Defining the colour of the background
 * Defining if sub-albums will inherit the configuration
 
-## Configuration
+## Slideshow
 
-### File format
+* Showing a button which lets you pick which background, between black and white, should be used for the picture you are currently viewing in the slideshow
+
+# Set up
+
+## File
+
+The file has to be named **`gallery.cnf`**
+
+### Format
+
 UTF-8, **without BOM**. A file created from within the web GUI works.
 
-### Structure
+## Structure
+
 It's advised to add a comment in the file, so that people stumbling upon that file know what it's for.
 Comments start with #.
 
@@ -59,16 +66,21 @@ sorting:
   inherit: yes
 ```
 
-### Supported variables
+## Supported variables
 
-#### Features
+### Global features
 
-Only supported at either the root of the instance or inside a shared folder
+Used to configure the app. Only supported if `gallery.cnf` is placed in the root of the instance
 
 * `external_shares`: set it to yes in your root configuration file if you want to be able to load images coming from external clouds
 * `native_svg`: set it to yes in your root configuration file if you want to be able to see SVG images rendered by the browser. This may represent a security risk if you can't fully trust your SVG files
 * `background_colour_toggle`: set it to yes in your root configuration file if you want to have an additional button in the slideshow, enabling you to toggle the colour of the background of the transparent images you're viewing between black and white
 
+_Warning: External shares are 20-50 times slower than local shares. Be prepared to wait a long time before being able to see all the images contained in a shared album_
+
+### Album configuration
+
+Each album can be individually configured using the following configuration sections. It's possible to use the `inherit` parameter to make sure all sub-albums are configured the same way.
 #### Design
 
 * `background`: lets you define the colour of the background of the photowall using the RGB hexadecimal representation of that colour. Per example: `"#ffa033"`. **Important:** you must use quotes around the value or it will be ignored. It is strongly recommended to use a custom theme, with a CSS loading spinner if you intend to use this feature. You can use [this colour wheel](http://paletton.com/) to find a colour you like
@@ -82,34 +94,30 @@ Only supported at either the root of the instance or inside a shared folder
 * `copyright_link`: any file (i.e. copyright.html), in the album itself, which will be downloaded when the user clicks on the link
 * `inherit`: set it to yes if you want sub-folders to inherit this part of the configuration
 
+See [this page](http://www.markitdown.net/markdown) for the markdown syntax
+
+_Note: Do not add links to your `copyright` string if you intend on adding a `copyright link`_
+
 #### Sorting
 
 * `sorting`: `date` or `name`. `date` only works for files
 * `sort_order`: `asc` or `des`
 * `inherit`: set it to yes if you want sub-folders to inherit this part of the configuration
 
-See [this page](http://www.markitdown.net/markdown) for the markdown syntax
-
-_Note: Do not add links to your `copyright` string if you intend on adding a `copyright link`_
-
-_Warning: External shares are 20-50 times slower than local shares. Be prepared to wait a long time before being able to see all the images contained in a shared album_
-
-### Possible future extensions
+## Possible future extensions
 
 * Different sorting parameters for albums
 
-## Sorting
+# Notes
 * in case only the sort `type` variable has been set, the default sort order will be used
 * in case only the sort `order` variable has been found, the sort configuration will be ignored and the script will keep looking for a valid configuration in upper folders
-
-## Tips
 * To enable a feature such as native SVG in a public share, you need to create in that folder a configuration file containing that feature
 * If you share a folder publicly, don't forget to add all the files you link to (description.md or copyright.md per example) inside the shared folder as the user won't have access to files stored in the parent folder
 * Since people can download a whole folder as an archive, it's usually best to include all files within a shared folder as opposed to adding text directly in the configuration file
 
-## Examples
+# Examples
 
-### Sorting only
+## Sorting only
 
 Applies to the current folder only
 
@@ -121,7 +129,7 @@ sorting:
   order: asc
 ```
 
-### Short description and link to copyright document
+## Short description and link to copyright document
 
 Applies to the current folder and all of its sub-folders
 
@@ -138,7 +146,7 @@ information:
   inherit: yes
 ```
 
-### Load images from external clouds
+## Load images from external clouds
 
 **Features can only be defined in the root folder**
 
@@ -152,7 +160,7 @@ features:
 ...
 ```
 
-### Enabling native SVG
+## Enabling native SVG
 
 **Special features can only be defined in the root folder**
 
