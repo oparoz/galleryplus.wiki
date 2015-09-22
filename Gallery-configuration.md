@@ -1,9 +1,7 @@
 # Album and special features configuration
 It's possible to configure a Gallery+ album via a simple text file, using the [Yaml](https://en.wikipedia.org/wiki/YAML) markup language.
 
-**Note: You need to refresh the browser after changing your configuration**
-
-**Note: You need to refresh the browser after changing your configuration**
+**Note: You need to refresh the browser after changing your configuration if you want to see the changes in the Files app**
 
 ## Features
 
@@ -13,6 +11,7 @@ The following special features are currently implemented:
 
 * Enabling native SVG support
 * Enabling access to external shares
+* Showing a button which lets you pick which background, between black and white, should be used for the picture you are currently viewing in the slideshow
 
 ### Albums 
 
@@ -40,7 +39,14 @@ http://symfony.com/doc/current/components/yaml/yaml_format.html
 
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
+features:
+  external_shares: yes
+  native_svg: yes
+  background_colour_toggle: yes
+design:
+  background: "#ff9f00"
+  inherit: yes
 information:
   description: This is an **album description** which is only shown if there is no `description_link`
   description_link: readme.md
@@ -51,23 +57,36 @@ sorting:
   type: date
   order: des
   inherit: yes
-features:
-  external_shares: yes
-  native_svg: yes
 ```
 
 ### Supported variables
+
+#### Features
+
+Only supported at either the root of the instance or inside a shared folder
+
+* `external_shares`: set it to yes in your root configuration file if you want to be able to load images coming from external clouds
+* `native_svg`: set it to yes in your root configuration file if you want to be able to see SVG images rendered by the browser. This may represent a security risk if you can't fully trust your SVG files
+* `background_colour_toggle`: set it to yes in your root configuration file if you want to have an additional button in the slideshow, enabling you to toggle the colour of the background of the transparent images you're viewing between black and white
+
+#### Design
+
+* `background`: lets you define the colour of the background of the photowall using the RGB hexadecimal representation of that colour. Per example: `"#ffa033"`. **Important:** you must use quotes around the value or it will be ignored. It is strongly recommended to use a custom theme, with a CSS loading spinner if you intend to use this feature. You can use [this colour wheel](http://paletton.com/) to find a colour you like
+* `inherit`: set it to yes if you want sub-folders to inherit this part of the configuration
+
+#### Album presentation
 
 * `description`: a markdown formatted string which will be displayed in the info box. It can spread over multiple lines using the Yaml markers
 * `description_link`: a markdown file located within the album and which will be parsed and displayed in the info box instead of the description
 * `copyright`: a markdown formatted string. You can add links to external resources if you need to.
 * `copyright_link`: any file (i.e. copyright.html), in the album itself, which will be downloaded when the user clicks on the link
+* `inherit`: set it to yes if you want sub-folders to inherit this part of the configuration
+
+#### Sorting
+
 * `sorting`: `date` or `name`. `date` only works for files
 * `sort_order`: `asc` or `des`
 * `inherit`: set it to yes if you want sub-folders to inherit this part of the configuration
-* `external_shares`: set it to yes in your root configuration file if you want to be able to load images coming from external clouds
-* `native_svg`: set it to yes in your root configuration file if you want to be able to see SVG images rendered by the browser. This may represent a security risk if you can't fully trust your SVG files
-* `background_colour_toggle`: set it to yes in your root configuration file if you want to have an additional button in the slideshow, enabling you to toggle the colour of the background of the transparent images you're viewing between black and white
 
 See [this page](http://www.markitdown.net/markdown) for the markdown syntax
 
@@ -96,7 +115,7 @@ Applies to the current folder only
 
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 sorting:
   type: date
   order: asc
@@ -109,7 +128,7 @@ Applies to the current folder and all of its sub-folders
 This also shows you the syntax you can use to spread a description over multiple lines
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 information:
   description: | # La Maison Bleue, Winter '16
     This is our Winter 2016 collection shot in **Kyoto**
@@ -127,7 +146,7 @@ You can add standard configuration items to the same configuration file
 
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 features:
   external_shares: yes
 ...
@@ -141,7 +160,7 @@ You can add standard configuration items to the same configuration file
 
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 features:
   native_svg: yes
 ...

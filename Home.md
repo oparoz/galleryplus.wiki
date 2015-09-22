@@ -9,7 +9,7 @@ The goals of the Gallery+ app are:
 * to allow advanced users to have access to features not available in the official Gallery app
 
 It is not
-* a thumbnail view of files (no pdf, fonts, office doc, etc. previews)
+* a grid/thumbnail view of files (no pdf, fonts, office doc, etc. previews)
 
 ## Target
 
