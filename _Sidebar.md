@@ -8,6 +8,7 @@
 * Configuration
 	* [Gallery+ configuration](Gallery--configuration)
 	* [How to ignore folders](How-to-ignore-folders)
+	* [Displaying SVGs](Displaying-SVGs)
 * Developers
 	* [Coding guidelines](Coding-guidelines)
 	* [RESTful API](RESTful-API)
