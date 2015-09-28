@@ -10,6 +10,7 @@
 	* [How to ignore folders](How-to-ignore-folders)
 * Developers
 	* [Coding guidelines](Coding-guidelines)
+	* [RESTful API](RESTful-API)
 	* [Plugin ideas](Plugin-ideas)
 	* [Behavioural, functional and unit testing-suite](Behavioural,-functional-and-unit-testing-suite)
 	* [API doc and code coverage report](https://interfasys.github.io/galleryplus/)
