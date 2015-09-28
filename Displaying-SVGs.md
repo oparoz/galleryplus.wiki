@@ -15,7 +15,7 @@ You simply add `OC\Preview\SVG` to your list of enabled providers
 
 ### Caveats
 
-* `xlink:href` attributes are not supported and the preview will be empty
+* `xlink:href` attributes are not supported and the preview will be empty if the file contains at list one of them
 
 ### Notes
 
