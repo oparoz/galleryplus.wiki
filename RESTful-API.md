@@ -2,7 +2,7 @@
 
 * Versioning will happen using headers
 * Authentication happens via HTTP auth
-* Root URL is `https://<host>/<folder>/index.php/apps/gallery
+* Root URL is `https://<host>/<folder>/index.php/apps/galleryplus`
 
 ## Config API
 
