@@ -39,10 +39,6 @@ if (conditionA && conditionB)
 
 If conditionA is false, conditionB will never be tested.
 
-### Rootfolder
-
-If you get the root folder via `server->getRootFolder()`, you only have access to the local file system. 
-
 ### Cache
 
 When searching in a storage's cache, you can't limit the scope to a specific path, the cache will look in the entire storage.
