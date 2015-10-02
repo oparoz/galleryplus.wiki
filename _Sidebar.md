@@ -9,6 +9,9 @@
 	* [Gallery+ configuration](Gallery--configuration)
 	* [How to ignore folders](How-to-ignore-folders)
 	* [Displaying SVGs](Displaying-SVGs)
+* OCC commands
+	* [Create Thumbnails](Create-Thumbnails)
+	* [Delete Thumbnails](Delete-Thumbnails)
 * Developers
 	* [Coding guidelines](Coding-guidelines)
 	* [RESTful API](RESTful-API)
