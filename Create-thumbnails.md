@@ -7,7 +7,7 @@
 * for all users
 * for a specific path. This includes mounted shares
 
-**Note: it will be impossible to access the scanned folder (and its children) while the command is still running**
+**Note: it is impossible to access the scanned folder (and its children) while the command is running**
 
 ### Arguments
 
