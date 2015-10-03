@@ -7,6 +7,8 @@
 * for all users
 * for a specific path. This includes mounted shares
 
+**Note: it will be impossible to access the scanned folder (and its children) while the command is still running**
+
 ### Arguments
 
 * `user_id` will rescan all files of the given user(s) located in the files folder and create thumbnails of visual media files
