@@ -14,6 +14,7 @@
 	* [Delete Thumbnails](Delete-Thumbnails)
 * Developers
 	* [Coding guidelines](Coding-guidelines)
+	* [Libaries](Libaries)
 	* [RESTful API](RESTful-API)
 	* [Plugin ideas](Plugin-ideas)
 	* [Behavioural, functional and unit testing-suite](Behavioural,-functional-and-unit-testing-suite)
