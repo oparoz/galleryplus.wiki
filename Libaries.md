@@ -26,7 +26,7 @@ See https://github.com/owncloud/gallery/blob/master/composer.json for an always 
 * custom version of github-markdown-css
 * dompurify
 * commonmark
-* owncloud/share',
+* owncloud/share
 * bigshot
 * image-scale/image-scale.min
 
