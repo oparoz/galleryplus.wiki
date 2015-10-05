@@ -1,3 +1,7 @@
+# WARNING - BETA QUALITY
+
+**This can change at any time before the official launch. Use it to test your apps and provide feedback and do contact @oparoz so that we can discuss changes**
+
 ## General
 
 * Versioning will happen using headers
