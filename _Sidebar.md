@@ -1,6 +1,7 @@
 [[Home]]
 
 * General
+	* [[Requirements]]
 	* [Browser support](Browser-support)
 	* [[Shortcuts]]
 	* [[Slideshow]]
