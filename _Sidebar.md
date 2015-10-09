@@ -7,6 +7,7 @@
 * Installation
 	* [[Requirements]]
 	* [Browser support](Browser-support)
+	* [Defining the PHP memory_limit](Defining-the-PHP-memory_limit)
 	* [Migrating from Gallery+ and vice versa](Migrating-from-Gallery--and-vice-versa)
 * Configuration
 	* [Gallery+ configuration](Gallery--configuration)
