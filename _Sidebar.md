@@ -1,12 +1,13 @@
 [[Home]]
 
 * General
-	* [[Requirements]]
-	* [Browser support](Browser-support)
 	* [[Shortcuts]]
 	* [[Slideshow]]
-	* [Migrating from Gallery+ and vice versa](Migrating-from-Gallery--and-vice-versa)
 	* [Known issues](Known-issues)
+* Installation
+	* [[Requirements]]
+	* [Browser support](Browser-support)
+	* [Migrating from Gallery+ and vice versa](Migrating-from-Gallery--and-vice-versa)
 * Configuration
 	* [Gallery+ configuration](Gallery--configuration)
 	* [How to ignore folders](How-to-ignore-folders)
