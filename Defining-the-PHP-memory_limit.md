@@ -4,7 +4,7 @@ If you get a message like this one,
 "Allowed memory size of 536870912 bytes exhausted (tried to allocate 13743895345 bytes) at DOCROOT/lib/private/image.php#xxx"
 ```
 
-it is likely that you have a PHP `memory_limit` set too low.
+it is likely that you have a PHP `memory_limit` set too low for your needs. Image processing requires a lot of memory.
 
 ### Understanding your requirements
 
