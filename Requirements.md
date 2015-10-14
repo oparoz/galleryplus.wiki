@@ -29,6 +29,7 @@ For the list of supported features for each browser, see [this wiki page](https:
 * ownCloud >= 8.2
 * [See ownCloud's requirements](https://doc.owncloud.org/server/8.2/admin_manual/installation/source_installation.html#prerequisites)
 * A high enough `memory_limit` in the PHP configuration for the ownCloud domain to prevent PHP from crashing when processing large images. See this [wiki article](https://github.com/owncloud/gallery/wiki/Defining-the-PHP-memory_limit) for more details
+* `'appcodechecker' => false` (default) in your config.php as it's currently not possible to write compliant code using the tools provided by `core` when accessing the filesystem
 
 ### Recommended
 * FreeBSD or Linux server
