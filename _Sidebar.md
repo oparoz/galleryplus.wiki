@@ -24,3 +24,5 @@
 	* [Behavioural, functional and unit testing-suite](Behavioural,-functional-and-unit-testing-suite)
 	* [API doc and code coverage report](https://interfasys.github.io/galleryplus/)
 	* [Travis CI configuration](Travis-CI-configuration)
+	* [Acceptance tests](Acceptance-tests)
+		* [[Breadcrumbs]]
