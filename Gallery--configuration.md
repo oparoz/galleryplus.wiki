@@ -1,7 +1,5 @@
 It's possible to configure a Gallery+ album via a simple text file named **gallery.cnf** which contains parameters structured using the [Yaml](https://en.wikipedia.org/wiki/YAML) markup language.
 
-**Note: You need to refresh the browser after changing your configuration if you want to see the changes in the Files app**
-
 # Features
 
 The following features are currently implemented:
@@ -29,6 +27,15 @@ The following features are currently implemented:
 ## File
 
 The file has to be named **`gallery.cnf`**
+
+`gallery.cnf` is not a file with is used globally and which requires administrative privileges, it's a file which can be placed by users in various locations in their folders hierarchy.
+
+To enable features, it has to be placed in the user's top folder, symbolised in the Web
+GUI by the home icon and it will end up being placed in `data/<user>/files/`.
+
+To configure an album, the file will be placed in the album itself. 
+
+**Note: You need to refresh the browser after changing your configuration if you want to see the changes in the Files app**
 
 ### Format
 
@@ -72,7 +79,7 @@ sorting:
 
 Used to configure the app. Only supported if `gallery.cnf` is placed in the root of the instance
 
-* `external_shares`: set it to yes in your root configuration file if you want to be able to load images coming from external clouds
+* `external_shares`: set it to yes in your root configuration file if you want to be able to load images stored on external locations, when using the `files_external` app
 * `native_svg`: set it to yes in your root configuration file if you want to be able to see SVG images rendered by the browser. This may represent a security risk if you can't fully trust your SVG files
 * `background_colour_toggle`: set it to yes in your root configuration file if you want to have an additional button in the slideshow, enabling you to toggle the colour of the background of the transparent images you're viewing between black and white
 

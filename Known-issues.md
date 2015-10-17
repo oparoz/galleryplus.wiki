@@ -10,4 +10,4 @@
 
 It is currently not possible to write compliant code using the tools provided by core when accessing the filesystem, so we had to make an exception. You can see exactly where we had to use non-compliant code by using the [occ utility](https://github.com/owncloud/documentation/blob/master/admin_manual/configuration_server/occ_command.rst):
 
-`$ sudo -uwww-data ./occ app:check-code gallery`
+`$ sudo -uwww-data ./occ app:check-code galleryplus`

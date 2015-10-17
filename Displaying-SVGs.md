@@ -1,4 +1,4 @@
-There are currently two ways to display SVGs in Gallery
+There are currently two ways to display SVGs in Gallery+
 
 ## Using the SVG provider
 
@@ -27,7 +27,7 @@ You simply add the following information to your `gallery.cnf` file, placed in t
 
 ```
 ---
-# Gallery configuration file
+# Gallery+ configuration file
 features:
   ...
   native_svg: yes

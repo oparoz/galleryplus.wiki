@@ -15,7 +15,7 @@
 * jakub-onderka/php-parallel-lint
 * jakub-onderka/php-console-highlighter
 
-See https://github.com/owncloud/gallery/blob/master/composer.json for an always up to date list
+See https://github.com/interfasys/galleryplus/blob/master/composer.json for an always up to date list
 
 ## Javascript
 
@@ -35,4 +35,4 @@ See https://github.com/owncloud/gallery/blob/master/composer.json for an always 
 * JQuery 1
 * Underscore
 
-See https://github.com/owncloud/gallery/blob/master/js/bower.json and https://github.com/owncloud/gallery/blob/master/templates/part.content.php for an always up to date list
+See https://github.com/interfasys/galleryplus/blob/master/js/bower.json and https://github.com/interfasys/galleryplus/blob/master/templates/part.content.php for an always up to date list
